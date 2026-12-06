@@ -1,0 +1,7 @@
+streamlit
+fitdecode
+pandas
+numpy
+plotly
+jinja2
+matplotlib
